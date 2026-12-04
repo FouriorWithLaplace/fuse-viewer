@@ -1,0 +1,5 @@
+numpy>=1.26.0
+netCDF4>=1.7.2
+h5py>=3.11.0
+# Local access, refresh-session, and password-reset tokens.
+pyjwt>=2.8.0

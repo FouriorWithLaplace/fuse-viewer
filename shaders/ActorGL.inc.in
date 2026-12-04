@@ -1,0 +1,2 @@
+constexpr char vertexSource[] = R"glsl(@gl_vertex@)glsl";
+constexpr char fragmentSource[] = R"glsl(@gl_fragment@)glsl";
